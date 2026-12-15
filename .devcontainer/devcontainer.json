@@ -1,0 +1,10 @@
+{
+  "forwardPorts": [8069],
+  "portsAttributes": {
+    "8069": {
+      "label": "Odoo 19",
+      "onAutoForward": "openBrowser",
+      "visibility": "private"
+    }
+  }
+}
